@@ -11,7 +11,7 @@ nav_order: 1
 
 * **Ma, T.**, Verchand, K. A., Gao, C. and Samworth, R. J. (2026) Adaptive confidence intervals with missing data. *Preprint, arXiv:2609.28336.* [[arXiv]](https://arxiv.org/abs/2609.28336)
   
-* **Ma, T.**, Wang, T. and Samworth, R. J. (2026) Optimal in-context adaptivity and distributional robustness of transformers. *Advances in Neural Information Processing Systems (NeurIPS), to appear.* [[arXiv]](https://arxiv.org/abs/2510.23254) <br>
+* **Ma, T.**, Wang, T. and Samworth, R. J. (2026) Optimal in-context adaptivity and distributional robustness of transformers. *Advances in Neural Information Processing Systems (NeurIPS).* [[arXiv]](https://arxiv.org/abs/2510.23254), [[OpenReview]](https://openreview.net/forum?id=5YXJKkV5dy) <br>
   ---(Student Paper Award, ASA Nonparametric Statistics Section, JSM 2026)
 
 * **Ma, T.**, Wang, T. and Samworth, R. J. (2026) Deep learning with missing data. *Journal of the Royal Statistical Society Series&nbsp;B.* [[arXiv]](https://arxiv.org/abs/2504.15388), [[Journal]](https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag114/8747034) <br>
